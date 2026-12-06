@@ -1,0 +1,7 @@
+F:\programming\c#-project\data-structure\Doubly-Linked-list\Doubly-Linked-list\bin\Debug\Doubly-Linked-list.exe.config
+F:\programming\c#-project\data-structure\Doubly-Linked-list\Doubly-Linked-list\bin\Debug\Doubly-Linked-list.exe
+F:\programming\c#-project\data-structure\Doubly-Linked-list\Doubly-Linked-list\bin\Debug\Doubly-Linked-list.pdb
+F:\programming\c#-project\data-structure\Doubly-Linked-list\Doubly-Linked-list\obj\Debug\Doubly-Linked-list.csproj.AssemblyReference.cache
+F:\programming\c#-project\data-structure\Doubly-Linked-list\Doubly-Linked-list\obj\Debug\Doubly-Linked-list.csproj.CoreCompileInputs.cache
+F:\programming\c#-project\data-structure\Doubly-Linked-list\Doubly-Linked-list\obj\Debug\Doubly-Linked-list.exe
+F:\programming\c#-project\data-structure\Doubly-Linked-list\Doubly-Linked-list\obj\Debug\Doubly-Linked-list.pdb

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\programming\\c#-project\\data-structure\\Doubly-Linked-list\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8B05419-2810-4C6F-A2F7-C6C83605BDFC}|Doubly-Linked-list\\Doubly-Linked-list.csproj|f:\\programming\\c#-project\\data-structure\\doubly-linked-list\\doubly-linked-list\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8B05419-2810-4C6F-A2F7-C6C83605BDFC}|Doubly-Linked-list\\Doubly-Linked-list.csproj|solutionrelative:doubly-linked-list\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8B05419-2810-4C6F-A2F7-C6C83605BDFC}|Doubly-Linked-list\\Doubly-Linked-list.csproj|f:\\programming\\c#-project\\data-structure\\doubly-linked-list\\doubly-linked-list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8B05419-2810-4C6F-A2F7-C6C83605BDFC}|Doubly-Linked-list\\Doubly-Linked-list.csproj|solutionrelative:doubly-linked-list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Node.cs",
+              "DocumentMoniker": "F:\\programming\\c#-project\\data-structure\\Doubly-Linked-list\\Doubly-Linked-list\\Node.cs",
+              "RelativeDocumentMoniker": "Doubly-Linked-list\\Node.cs",
+              "ToolTip": "F:\\programming\\c#-project\\data-structure\\Doubly-Linked-list\\Doubly-Linked-list\\Node.cs*",
+              "RelativeToolTip": "Doubly-Linked-list\\Node.cs*",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwGEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:12:48.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\programming\\c#-project\\data-structure\\Doubly-Linked-list\\Doubly-Linked-list\\Program.cs",
+              "RelativeDocumentMoniker": "Doubly-Linked-list\\Program.cs",
+              "ToolTip": "F:\\programming\\c#-project\\data-structure\\Doubly-Linked-list\\Doubly-Linked-list\\Program.cs",
+              "RelativeToolTip": "Doubly-Linked-list\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA4wB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:12:30.465Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
